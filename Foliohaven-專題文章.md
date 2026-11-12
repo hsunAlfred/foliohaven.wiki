@@ -1,5 +1,3 @@
-# Foliohaven 專題文章
-
 從系統介紹到實際建站，分享 Foliohaven 的使用方式與 AI Agent 工作流程。本系列預計五篇，以下依建議閱讀順序整理已發布文章。
 
 [瀏覽專題總覽](https://www.alfred.wiki/category/others/foliohaven/)
