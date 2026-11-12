@@ -1,1 +1,13 @@
-Welcome to the foliohaven wiki!
+# Foliohaven 專題文章
+
+從系統介紹到實際建站，分享 Foliohaven 的使用方式與 AI Agent 工作流程。本系列預計五篇，以下依建議閱讀順序整理已發布文章。
+
+[瀏覽專題總覽](https://www.alfred.wiki/category/others/foliohaven/)
+
+1. [Foliohaven：支援 AI Agent Workflow 的開源靜態網站與部落格系統](https://www.alfred.wiki/others/foliohaven/foliohaven-introduction/)
+
+   認識系統定位、主要功能與 AI Agent 工作方式。
+
+2. [從 0 開始：透過 AI Agent 建立並部署 Foliohaven 網站](https://www.alfred.wiki/others/foliohaven/foliohaven-ai-agent-build-deploy/)
+
+   從環境設定、頁面客製到 Studio 發文與部署驗收。
