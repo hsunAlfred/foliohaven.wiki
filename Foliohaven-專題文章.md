@@ -9,3 +9,7 @@
 2. [從 0 開始：透過 AI Agent 建立並部署 Foliohaven 網站](https://www.alfred.wiki/others/foliohaven/foliohaven-ai-agent-build-deploy/)
 
    從環境設定、頁面客製到 Studio 發文與部署驗收。
+
+3. [從工程師視角看 SEO：頁面渲染、索引管理與效能優化](https://www.alfred.wiki/others/foliohaven/foliohaven-technical-seo/)
+
+   認識頁面渲染、索引管理與效能優化，以及 Foliohaven 的工程設計。
