@@ -13,3 +13,7 @@
 3. [從工程師視角看 SEO：頁面渲染、索引管理與效能優化](https://www.alfred.wiki/others/foliohaven/foliohaven-technical-seo/)
 
    認識頁面渲染、索引管理與效能優化，以及 Foliohaven 的工程設計。
+
+4. [Foliohaven 的 SEO 設計與實務：簡潔設定、繼承機制與內容品質](https://www.alfred.wiki/others/foliohaven/foliohaven-seo-settings-inheritance/)
+
+   了解 SEO 欄位、三層繼承與 Studio 操作，確認設定生效與內容品質。
