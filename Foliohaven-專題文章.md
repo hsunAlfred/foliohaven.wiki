@@ -1,4 +1,4 @@
-從系統介紹到實際建站，分享 Foliohaven 的使用方式與 AI Agent 工作流程。本系列預計五篇，以下依建議閱讀順序整理已發布文章。
+從系統介紹、建站與 SEO 設定，到日常維護、備份與復原，分享 Foliohaven 的使用方式與 AI Agent 工作流程。本系列共五篇，已全部上線，以下依建議閱讀順序整理。
 
 [瀏覽專題總覽](https://www.alfred.wiki/category/others/foliohaven/)
 
@@ -17,3 +17,7 @@
 4. [Foliohaven 的 SEO 設計與實務：簡潔設定、繼承機制與內容品質](https://www.alfred.wiki/others/foliohaven/foliohaven-seo-settings-inheritance/)
 
    了解 SEO 欄位、三層繼承與 Studio 操作，確認設定生效與內容品質。
+
+5. [網站上線後：如何讓 AI Agent 幫你更新、維護與復原 Foliohaven](https://www.alfred.wiki/others/foliohaven/foliohaven-ai-agent-maintenance-recovery/)
+
+   運用 AI Agent 更新內容與版型，完成備份、版本升級、異常診斷與復原。
